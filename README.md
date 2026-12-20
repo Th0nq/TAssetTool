@@ -8,5 +8,6 @@ A lightweight asset viewer for League of Legends.
 - **Submesh Management:** Toggle visibility, hover to highlight 3D geometry & UVs, can override textures.
 - **Animation Playback:** Play animations, just remember to select the skin's SKN first.
 
-<img width="1832" height="951" alt="image" src="https://github.com/user-attachments/assets/cac4262d-0aaa-44bd-8259-180a528aca21" />
+<img width="1793" height="914" alt="image" src="https://github.com/user-attachments/assets/230e992a-e220-48bb-a7d0-22ae31e9c26e" />
+
 
